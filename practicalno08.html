@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Selectors</title>
+
+<style>
+
+/* 1️⃣ Universal Selector */
+*{
+    font-family: Arial;
+}
+
+/* 2️⃣ Class Selector */
+.box{
+    background-color: #ffd6e0;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* 3️⃣ ID Selector */
+#title{
+    color: #6a0dad;
+    text-align: center;
+}
+
+/* 4️⃣ Descendant Selector */
+.box p{
+    color: #333;
+    font-size: 14px;
+}
+
+/* 5️⃣ Group Selector */
+h3, span{
+    color: #e63946;
+}
+
+</style>
+</head>
+<body>
+
+<h2 id="title">CSS Selectors Example</h2>
+
+<div class="box">
+    <p>This paragraph is inside class box.</p>
+</div>
+
+<h3>Grouped Heading</h3>
+<span>Grouped Span Text</span>
+
+</body>
+</html>

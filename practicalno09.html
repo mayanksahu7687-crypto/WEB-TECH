@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Webpage</title>
+
+    <style>
+        
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+        }
+
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+
+        .box {
+            background-color: #f2f2f2;
+            padding: 1.2rem;
+            margin: 1rem 0;
+            border-radius: 0.5rem;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+
+       
+        @media (min-width: 600px) {
+            .container {
+                display: flex;
+                gap: 1rem;
+            }
+
+            .box {
+                width: 50%;
+            }
+        }
+
+        
+        @media (min-width: 992px) {
+            body {
+                font-size: 1.1rem;
+            }
+
+            .box {
+                width: 33.33%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Responsive Website</h1>
+        <p>Mobile-First Design Example</p>
+    </header>
+
+    <div class="container">
+        <div class="box">
+            <h2>Section 1</h2>
+            <p>This layout adjusts automatically based on screen size.</p>
+        </div>
+
+        <div class="box">
+            <h2>Section 2</h2>
+            <p>Media queries make the page responsive.</p>
+        </div>
+
+        <div class="box">
+            <h2>Section 3</h2>
+            <p>Flexible units help scale content smoothly.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Responsive Design</p>
+    </footer>
+
+</body>
+</html>
